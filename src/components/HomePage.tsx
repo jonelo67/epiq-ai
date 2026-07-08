@@ -1119,8 +1119,7 @@ export default function HomePage() {
         </div>
         {/* Footer logo */}
         <div className="w-full flex justify-center items-center gap-4 pointer-events-none select-none mt-4 text-black/[0.08] relative z-10" style={{ marginBottom: '-3%' }}>
-          <img src="/epiq_logo.svg" alt="EpiQ AI" className="h-[12vw] md:h-[10vw] w-auto brightness-0 opacity-30" />
-          <span className="text-[10vw] md:text-[8vw] font-black tracking-tight leading-none text-black/30">EpiQ AI</span>
+          <img src="/epiq_logo.svg" alt="EpiQ AI" className="h-[10vw] md:h-[8vw] w-auto brightness-0 opacity-30" />
         </div>
       </footer>
     </main>

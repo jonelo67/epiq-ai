@@ -187,16 +187,15 @@ export default function Navbar() {
         {/* Mobile Navbar */}
         <div className="md:hidden">
           <div className="flex items-center justify-between px-5 py-4">
-            <Link href="/" className="flex items-center gap-2">
+            <Link href="/" className="flex items-center">
               <Image
                 alt="EpiQ AI logo"
                 src="/epiq_logo.svg"
-                width={36}
-                height={36}
+                width={110}
+                height={38}
                 className="h-8 w-auto"
                 unoptimized
               />
-              <span className={`text-lg font-bold ${textColor}`}>EpiQ AI</span>
             </Link>
             <button type="button" className={textColor} onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
               <MenuIcon />
@@ -238,16 +237,15 @@ export default function Navbar() {
         <div className={`hidden md:flex items-center justify-between px-8 lg:px-12 py-3 font-medium ${textColor}`}>
           {/* Left: Logo + Nav */}
           <div className="flex items-center gap-10">
-            <Link className="flex-shrink-0 flex items-center gap-2" href="/">
+            <Link className="flex-shrink-0 flex items-center" href="/">
               <Image
                 alt="EpiQ AI logo"
                 src="/epiq_logo.svg"
-                width={36}
-                height={36}
+                width={110}
+                height={38}
                 className="h-8 w-auto"
                 unoptimized
               />
-              <span className={`text-lg font-bold ${textColor}`}>EpiQ AI</span>
             </Link>
             <nav className="relative flex items-center gap-7 text-[15px] font-semibold">
               {/* Platform Dropdown (CSS group-hover) */}
