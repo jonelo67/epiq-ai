@@ -678,6 +678,109 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ═══ Case Studies Section ═══ */}
+      <div className="h-16 md:h-24" />
+      <section className="px-6 md:px-12 lg:px-20">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center max-w-2xl mx-auto">
+            <span className="inline-flex items-center gap-1.5 bg-indigo-500/10 text-indigo-600 rounded-lg px-2.5 py-1 text-sm font-bold mb-4">
+              <Icon.Book size={16} />
+              Case Studies
+            </span>
+            <h2 className="text-black font-black text-[32px] md:text-[44px] leading-[1.08] tracking-tight">Real results across industries</h2>
+            <p className="mt-4 text-black/50 text-base md:text-lg leading-relaxed font-medium">
+              See how EpiQ AI transforms operations, reduces waste, and drives savings in different sectors.
+            </p>
+          </div>
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+            {[
+              {
+                icon: <Icon.Cube size={22} className="text-emerald-600" />,
+                industry: 'Chemical Manufacturing',
+                title: '95% spoilage prediction accuracy cuts waste by $2.4M',
+                result: '42% reduction in material waste',
+                tags: ['Spoilage Prediction', 'Inventory', 'Analytics'],
+                quote: 'EpiQ AI predicted chemical degradation patterns we didn\'t even know existed. We went from reactive disposal to proactive lifecycle management.',
+                author: 'CTO',
+                company: 'Premium Chemical Solutions',
+                gradient: 'from-emerald-50 to-emerald-100/50',
+              },
+              {
+                icon: <Icon.Card size={22} className="text-blue-600" />,
+                industry: 'Financial Services',
+                title: 'AI-driven forecasting improves cash flow accuracy by 87%',
+                result: '$1.8M in optimized working capital',
+                tags: ['Financial Analytics', 'Forecasting', 'Reports'],
+                quote: 'Our finance team used to spend weeks on quarterly forecasts. Now EpiQ AI generates accurate projections in real-time, flagging risks before they materialize.',
+                author: 'CFO',
+                company: 'Atlas Financial Group',
+                gradient: 'from-blue-50 to-blue-100/50',
+              },
+              {
+                icon: <Icon.Briefcase size={22} className="text-amber-600" />,
+                industry: 'Food & Beverage',
+                title: 'Shelf-life prediction saves $1.2M in spoiled inventory',
+                result: '68% fewer expired product write-offs',
+                tags: ['Spoilage Prediction', 'Inventory', 'Procurement'],
+                quote: 'We were writing off millions in expired goods every year. EpiQ AI\'s spoilage models now tell us exactly when to discount, donate, or redistribute stock.',
+                author: 'VP Operations',
+                company: 'Harvest Fresh Foods',
+                gradient: 'from-amber-50 to-amber-100/50',
+              },
+              {
+                icon: <Icon.Building size={22} className="text-purple-600" />,
+                industry: 'Pharmaceutical Logistics',
+                title: 'Real-time cold chain monitoring cuts compliance incidents by 91%',
+                result: 'Zero regulatory fines in 12 months',
+                tags: ['Compliance', 'Predictions', 'Integrations'],
+                quote: 'Temperature deviations in our cold chain used to mean lost shipments and compliance headaches. EpiQ AI\'s predictive alerts give us hours of warning, not minutes.',
+                author: 'Quality Director',
+                company: 'MediChain Logistics',
+                gradient: 'from-purple-50 to-purple-100/50',
+              },
+            ].map((cs, i) => (
+              <div key={i} className={`rounded-2xl bg-gradient-to-br ${cs.gradient} p-8 relative overflow-hidden group nice-shadow`}>
+                <div className="absolute top-0 right-0 w-32 h-32 opacity-[0.06] pointer-events-none">
+                  <div className="absolute inset-0 rounded-full" style={{ background: 'radial-gradient(circle, currentColor 0%, transparent 70%)' }} />
+                </div>
+                <div className="relative z-10">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center nice-shadow">
+                      {cs.icon}
+                    </div>
+                    <span className="text-sm font-bold text-black/40 uppercase tracking-wider">{cs.industry}</span>
+                  </div>
+                  <h3 className="text-xl font-black text-black leading-snug">{cs.title}</h3>
+                  <div className="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-sm font-bold bg-white text-black/60 nice-shadow">
+                    <Icon.Sparkle size={14} className="text-emerald-500" />
+                    {cs.result}
+                  </div>
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {cs.tags.map((tag) => (
+                      <span key={tag} className="px-2.5 py-1 rounded-lg text-xs font-semibold bg-white/70 text-black/50">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                  <div className="mt-5 border-t border-black/5 pt-5">
+                    <p className="text-black/60 text-sm leading-relaxed italic">&ldquo;{cs.quote}&rdquo;</p>
+                    <div className="mt-3 flex items-center gap-2">
+                      <div className="w-7 h-7 rounded-full bg-black/10 flex items-center justify-center text-xs font-bold text-black/40">
+                        {cs.author.charAt(0)}
+                      </div>
+                      <div>
+                        <p className="text-sm font-semibold text-black/70">{cs.author}</p>
+                        <p className="text-xs text-black/40">{cs.company}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ═══ Enterprise Ready Section ═══ */}
       <div className="h-16 md:h-24" />
       <section id="pricing" className="px-6 md:px-12 lg:px-20">
