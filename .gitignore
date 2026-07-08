@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# TypeScript
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Playwright / extraction artifacts (skill data)
+chunks/
+for_chunks/
+creators_chunks/
+academia_chunks/
+personal_chunks/
+business_chunks/
+agencies_chunks/
+developers_chunks/
+page_data.json
+for_page_data.json
+creators_page_data.json
+academia_page_data.json
+personal_page_data.json
+business_page_data.json
+agencies_page_data.json
+developers_page_data.json
+screenshot*.png
+
+# Misc
+*.log
+.vercel
