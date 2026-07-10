@@ -10,6 +10,12 @@ module.exports = {
       colors: {
         background: 'var(--background)',
         foreground: 'var(--foreground)',
+        'light-grey': '#E2E7EA',
+        stone: '#313847',
+        blackout: '#131818',
+        tailwind: '#8AAAD9',
+        horizon: '#3E88FF',
+        oceanic: '#1248A6',
       },
     },
   },

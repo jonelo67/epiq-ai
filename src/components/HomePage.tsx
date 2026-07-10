@@ -220,14 +220,14 @@ const heroPreviews = [
 // ─── Feature Showcase Tabs ────────────────────────────────────────────────────
 
 const showcaseTabs = [
-  { name: 'Analytics', icon: Icon.Chart, color: '#3b82f6' },
-  { name: 'Inventory', icon: Icon.Cube, color: '#06b6d4' },
-  { name: 'Finance', icon: Icon.Card, color: '#22c55e' },
-  { name: 'Predictions', icon: Icon.Sparkle, color: '#a855f7' },
-  { name: 'Procurement', icon: Icon.Briefcase, color: '#f97316' },
-  { name: 'Reports', icon: Icon.File, color: '#64748b' },
-  { name: 'Compliance', icon: Icon.Shield, color: '#6366f1' },
-  { name: 'Integrations', icon: Icon.Plug, color: '#ec4899' },
+  { name: 'Analytics', icon: Icon.Chart, color: '#3E88FF' },
+  { name: 'Inventory', icon: Icon.Cube, color: '#1248A6' },
+  { name: 'Finance', icon: Icon.Card, color: '#313847' },
+  { name: 'Predictions', icon: Icon.Sparkle, color: '#8AAAD9' },
+  { name: 'Procurement', icon: Icon.Briefcase, color: '#131818' },
+  { name: 'Reports', icon: Icon.File, color: '#E2E7EA' },
+  { name: 'Compliance', icon: Icon.Shield, color: '#3E88FF' },
+  { name: 'Integrations', icon: Icon.Plug, color: '#1248A6' },
 ]
 
 const showcaseContent = [
@@ -254,26 +254,26 @@ type Integration = {
 }
 
 const integrations: Integration[] = [
-  { name: 'YouTube', color: '#FF0000', top: 0, left: 68, anim: 'float-0', delay: '0s', path: 'M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z' },
-  { name: 'Vimeo', color: '#1AB7EA', top: 0, left: 17, anim: 'float-1', delay: '-2s', path: 'M23.9765 6.4168c-.105 2.338-1.739 5.5429-4.894 9.6088-3.2679 4.247-6.0258 6.3699-8.2898 6.3699-1.409 0-2.578-1.294-3.553-3.881l-1.9179-7.1138c-.719-2.584-1.488-3.878-2.312-3.878-.179 0-.806.378-1.8809 1.132l-1.129-1.457a315.06 315.06 0 003.501-3.1279c1.579-1.368 2.765-2.085 3.5539-2.159 1.867-.18 3.016 1.1 3.447 3.838.465 2.953.789 4.789.971 5.5069.5389 2.45 1.1309 3.674 1.7759 3.674.502 0 1.256-.796 2.265-2.385 1.004-1.589 1.54-2.797 1.612-3.628.144-1.371-.395-2.061-1.614-2.061-.574 0-1.167.121-1.777.391 1.186-3.8679 3.434-5.7568 6.7619-5.6368 2.4729.06 3.6279 1.664 3.4929 4.7969z' },
-  { name: 'Loom', color: '#625DF5', top: 66, left: 34, anim: 'float-2', delay: '-4s', path: 'M24 10.665h-7.018l6.078-3.509-1.335-2.312-6.078 3.509 3.508-6.077L16.843.94l-3.508 6.077V0h-2.67v7.018L7.156.94 4.844 2.275l3.509 6.077-6.078-3.508L.94 7.156l6.078 3.509H0v2.67h7.017L.94 16.844l1.335 2.313 6.077-3.508-3.509 6.077 2.312 1.335 3.509-6.078V24h2.67v-7.017l3.508 6.077 2.312-1.335-3.509-6.078 6.078 3.509 1.335-2.313-6.077-3.508h7.017v-2.67H24zm-12 4.966a3.645 3.645 0 1 1 0-7.29 3.645 3.645 0 0 1 0 7.29z' },
-  { name: 'Figma', color: '#F24E1E', top: 66, left: 85, anim: 'float-3', delay: '-1s', path: 'M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z' },
-  { name: 'Google Analytics', color: '#E37400', top: 66, left: 0, anim: 'float-4', delay: '-3s', path: 'M22.84 2.9982v17.9987c.0086 1.6473-1.3197 2.9897-2.967 2.9984a2.9808 2.9808 0 01-.3677-.0208c-1.528-.226-2.6477-1.5558-2.6105-3.1V3.1204c-.0369-1.5458 1.0856-2.8762 2.6157-3.1 1.6361-.1915 3.1178.9796 3.3093 2.6158.014.1201.0208.241.0202.3619zM4.1326 18.0548c-1.6417 0-2.9726 1.331-2.9726 2.9726C1.16 22.6691 2.4909 24 4.1326 24s2.9726-1.3309 2.9726-2.9726-1.331-2.9726-2.9726-2.9726zm7.8728-9.0098c-.0171 0-.0342 0-.0513.0003-1.6495.0904-2.9293 1.474-2.891 3.1256v7.9846c0 2.167.9535 3.4825 2.3505 3.763 1.6118.3266 3.1832-.7152 3.5098-2.327.04-.1974.06-.3983.0593-.5998v-8.9585c.003-1.6474-1.33-2.9852-2.9773-2.9882z' },
-  { name: 'CodePen', color: '#000000', top: 132, left: 51, anim: 'float-5', delay: '-5s', path: 'M18.144 13.067v-2.134L16.55 12zm1.276 1.194a.628.628 0 01-.006.083l-.005.028-.011.053-.01.031c-.005.016-.01.031-.017.047l-.014.03a.78.78 0 01-.021.043l-.019.03a.57.57 0 01-.08.1l-.026.025a.602.602 0 01-.036.03l-.029.022-.01.008-6.782 4.522a.637.637 0 01-.708 0L4.864 14.79l-.01-.008a.599.599 0 01-.065-.052l-.026-.025-.032-.034-.021-.028a.588.588 0 01-.067-.11l-.014-.031a.644.644 0 01-.017-.047l-.01-.03c-.004-.018-.008-.036-.01-.054l-.006-.028a.628.628 0 01-.006-.083V9.739c0-.028.002-.055.006-.083l.005-.027.011-.054.01-.03a.574.574 0 01.12-.217l.031-.034.026-.025a.62.62 0 01.065-.052l.01-.008 6.782-4.521a.638.638 0 01.708 0l6.782 4.521.01.008.03.022.035.03c.01.008.017.016.026.025a.545.545 0 01.08.1l.019.03a.633.633 0 01.021.043l.014.03c.007.016.012.032.017.047l.01.031c.004.018.008.036.01.054l.006.027a.619.619 0 01.006.083zM12 0C5.373 0 0 5.372 0 12 0 18.627 5.373 24 12 24c6.628 0 12-5.372 12-12 0-6.627-5.372-12-12-12m0 10.492L9.745 12 12 13.51 14.255 12zm.638 4.124v2.975l4.996-3.33-2.232-1.493zm-6.272-.356l4.996 3.33v-2.974l-2.764-1.849zm11.268-4.52l-4.996-3.33v2.974l2.764 1.85zm-6.272-.356V6.41L6.366 9.74l2.232 1.493zm-5.506 1.549v2.134L7.45 12Z' },
-  { name: 'Typeform', color: '#262627', top: 132, left: 17, anim: 'float-6', delay: '-0.5s', path: 'M15.502 13.035c-.5 0-.756-.411-.756-.917 0-.505.252-.894.756-.894.513 0 .756.407.756.894-.004.515-.261.917-.756.917Zm-4.888-1.81c.292 0 .414.17.414.317 0 .357-.365.514-1.126.536 0-.442.253-.854.712-.854Zm-3.241 1.81c-.473 0-.67-.384-.67-.917 0-.527.202-.894.67-.894.477 0 .702.38.702.894 0 .537-.234.917-.702.917Zm-3.997-2.334h-.738l1.224 2.808c-.234.519-.36.648-.522.648-.171 0-.333-.138-.45-.259l-.324.43c.22.232.522.366.832.366.387 0 .685-.224.856-.626l1.413-3.371h-.725l-.738 2.012-.828-2.008Zm19.553.523c.36 0 .432.246.432.823v1.516H24v-1.914c0-.689-.473-.988-.91-.988-.386 0-.742.241-.94.688a.901.901 0 0 0-.891-.688c-.365 0-.73.232-.927.666v-.626h-.64v2.857h.64v-1.22c0-.617.324-1.114.765-1.114.36 0 .427.246.427.823v1.516h.64l-.005-1.225c0-.617.329-1.114.77-1.114Zm-5.1-.523h-.324v2.857h.639v-1.095c0-.693.306-1.163.76-1.163.118 0 .217.005.325.05l.099-.676c-.081-.009-.153-.018-.225-.018-.45 0-.774.309-.964.707V10.7h-.31Zm-2.327-.045c-.846 0-1.418.644-1.418 1.458 0 .845.58 1.475 1.418 1.475.85 0 1.431-.648 1.431-1.475-.004-.818-.594-1.458-1.431-1.458Zm-4.852 2.38c-.333 0-.581-.17-.685-.515.847-.036 1.675-.242 1.675-.988 0-.43-.423-.872-1.03-.872-.82 0-1.374.666-1.374 1.457 0 .828.545 1.476 1.36 1.476.567 0 .927-.228 1.21-.559l-.31-.42c-.329.335-.531.42-.846.42Zm-3.151-2.38c-.324 0-.648.188-.774.483v-.438h-.64v3.98h.64v-1.422c.135.205.445.34.72.34.85 0 1.3-.631 1.3-1.48-.004-.841-.445-1.463-1.246-1.463Zm-4.483-1.1H0v.622h1.18v3.38h.67v-3.38h1.166v-.622Zm9.502 1.145h-.383v.572h.383v2.285h.639v-2.285h.621v-.572h-.621v-.447c0-.286.117-.385.382-.385.1 0 .19.027.311.068l.144-.537c-.117-.067-.351-.094-.504-.094-.612 0-.972.367-.972 1.002v.393Z' },
-  { name: 'Stripe', color: '#635BFF', top: 198, left: 68, anim: 'float-7', delay: '-2.5s', path: 'M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697 0 12.165 0 9.667 0 7.589.654 6.104 1.872 4.56 3.147 3.757 4.992 3.757 7.218c0 4.039 2.467 5.76 6.476 7.219 2.585.92 3.445 1.574 3.445 2.583 0 .98-.84 1.545-2.354 1.545-1.875 0-4.965-.921-6.99-2.109l-.9 5.555C5.175 22.99 8.385 24 11.714 24c2.641 0 4.843-.624 6.328-1.813 1.664-1.305 2.525-3.236 2.525-5.732 0-4.128-2.524-5.851-6.594-7.305h.003z' },
-  { name: 'Miro', color: '#FFD02F', top: 198, left: 0, anim: 'float-8', delay: '-4.5s', path: 'M17.392 0H13.9L17 4.808 10.444 0H6.949l3.102 6.3L3.494 0H0l3.05 8.131L0 24h3.494L10.05 6.985 6.949 24h3.494L17 5.494 13.899 24h3.493L24 3.672 17.392 0z' },
-  { name: 'Notion', color: '#000000', top: 198, left: 34, anim: 'float-9', delay: '-1.5s', path: 'M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.981-.7-2.055-.607L3.01 2.295c-.466.046-.56.28-.374.466zm.793 3.08v13.904c0 .747.373 1.027 1.214.98l14.523-.84c.841-.046.935-.56.935-1.167V6.354c0-.606-.233-.933-.748-.887l-15.177.887c-.56.047-.747.327-.747.933zm14.337.745c.093.42 0 .84-.42.888l-.7.14v10.264c-.608.327-1.168.514-1.635.514-.748 0-.935-.234-1.495-.933l-4.577-7.186v6.952L12.21 19s0 .84-1.168.84l-3.222.186c-.093-.186 0-.653.327-.746l.84-.233V9.854L7.822 9.76c-.094-.42.14-1.026.793-1.073l3.456-.233 4.764 7.279v-6.44l-1.215-.139c-.093-.514.28-.887.747-.933zM1.936 1.035l13.31-.98c1.634-.14 2.055-.047 3.082.7l4.249 2.986c.7.513.934.653.934 1.213v16.378c0 1.026-.373 1.634-1.68 1.726l-15.458.934c-.98.047-1.448-.093-1.962-.747l-3.129-4.06c-.56-.747-.793-1.306-.793-1.96V2.667c0-.839.374-1.54 1.447-1.632z' },
-  { name: 'Calendly', color: '#006BFF', top: 264, left: 85, anim: 'float-0', delay: '-3.5s', path: 'M19.655 14.262c.281 0 .557.023.828.064 0 .005-.005.01-.005.014-.105.267-.234.534-.381.786l-1.219 2.106c-1.112 1.936-3.177 3.127-5.411 3.127h-2.432c-2.23 0-4.294-1.191-5.412-3.127l-1.218-2.106a6.251 6.251 0 0 1 0-6.252l1.218-2.106C6.736 4.832 8.8 3.641 11.035 3.641h2.432c2.23 0 4.294 1.191 5.411 3.127l1.219 2.106c.147.252.271.519.381.786 0 .004.005.009.005.014-.267.041-.543.064-.828.064-1.816 0-2.501-.607-3.291-1.306-.764-.676-1.711-1.517-3.44-1.517h-1.029c-1.251 0-2.387.455-3.2 1.278-.796.805-1.233 1.904-1.233 3.099v1.411c0 1.196.437 2.295 1.233 3.099.813.823 1.949 1.278 3.2 1.278h1.034c1.729 0 2.676-.841 3.439-1.517.791-.703 1.471-1.306 3.287-1.301Z' },
-  { name: 'Slack', color: '#4A154B', top: 264, left: 17, anim: 'float-1', delay: '-5.5s', path: 'M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z' },
-  { name: 'Zoom', color: '#0B5CFF', top: 264, left: 51, anim: 'float-2', delay: '-0.8s', path: 'M5.033 14.649H.743a.74.74 0 0 1-.686-.458.74.74 0 0 1 .16-.808L3.19 10.41H1.06A1.06 1.06 0 0 1 0 9.35h3.957c.301 0 .57.18.686.458a.74.74 0 0 1-.161.808L1.51 13.59h2.464c.585 0 1.06.475 1.06 1.06zM24 11.338c0-1.14-.927-2.066-2.066-2.066-.61 0-1.158.265-1.537.686a2.061 2.061 0 0 0-1.536-.686c-1.14 0-2.066.926-2.066 2.066v3.311a1.06 1.06 0 0 0 1.06-1.06v-2.251a1.004 1.004 0 0 1 2.013 0v2.251c0 .586.474 1.06 1.06 1.06v-3.311a1.004 1.004 0 0 1 2.012 0v2.251c0 .586.475 1.06 1.06 1.06zM16.265 12a2.728 2.728 0 1 1-5.457 0 2.728 2.728 0 0 1 5.457 0zm-1.06 0a1.669 1.669 0 1 0-3.338 0 1.669 1.669 0 0 0 3.338 0zm-4.82 0a2.728 2.728 0 1 1-5.458 0 2.728 2.728 0 0 1 5.457 0zm-1.06 0a1.669 1.669 0 1 0-3.338 0 1.669 1.669 0 0 0 3.338 0z' },
-  { name: 'Canva', color: '#00C4CC', top: 330, left: 0, anim: 'float-3', delay: '-2.8s', path: 'M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0z' },
-  { name: 'Airtable', color: '#18BFFF', top: 330, left: 68, anim: 'float-4', delay: '-4.2s', path: 'M11.992 1.966c-.434 0-.87.086-1.28.257L1.779 5.917c-.503.208-.49.908.012 1.116l8.982 3.558a3.266 3.266 0 0 0 2.454 0l8.982-3.558c.503-.196.503-.908.012-1.116l-8.957-3.694a3.255 3.255 0 0 0-1.272-.257zM23.4 8.056a.589.589 0 0 0-.222.045l-10.012 3.877a.612.612 0 0 0-.38.564v8.896a.6.6 0 0 0 .821.552L23.62 18.1a.583.583 0 0 0 .38-.551V8.653a.6.6 0 0 0-.6-.596zM.676 8.095a.644.644 0 0 0-.48.19C.086 8.396 0 8.53 0 8.69v8.355c0 .442.515.737.908.54l6.27-3.006.307-.147 2.969-1.436c.466-.22.43-.908-.061-1.092L.883 8.138a.57.57 0 0 0-.207-.044z' },
-  { name: 'Intercom', color: '#6AFDEF', top: 330, left: 34, anim: 'float-5', delay: '-1.2s', path: 'M21 0H3C1.343 0 0 1.343 0 3v18c0 1.658 1.343 3 3 3h18c1.658 0 3-1.342 3-3V3c0-1.657-1.342-3-3-3zm-5.801 4.399c0-.44.36-.8.802-.8.44 0 .8.36.8.8v10.688c0 .442-.36.801-.8.801-.443 0-.802-.359-.802-.801V4.399zM11.2 3.994c0-.44.357-.799.8-.799s.8.359.8.799v11.602c0 .44-.357.8-.8.8s-.8-.36-.8-.8V3.994zm-4 .405c0-.44.359-.8.799-.8.443 0 .802.36.802.8v10.688c0 .442-.36.801-.802.801-.44 0-.799-.359-.799-.801V4.399zM3.199 6c0-.442.36-.8.802-.8.44 0 .799.358.799.8v7.195c0 .441-.359.8-.799.8-.443 0-.802-.36-.802-.8V6zM20.52 18.202c-.123.105-3.086 2.593-8.52 2.593-5.433 0-8.397-2.486-8.521-2.593-.335-.288-.375-.792-.086-1.128.285-.334.79-.375 1.125-.09.047.041 2.693 2.211 7.481 2.211 4.848 0 7.456-2.186 7.479-2.207.334-.289.839-.25 1.128.086.289.336.25.84-.086 1.128zm.281-5.007c0 .441-.36.8-.801.8-.441 0-.801-.36-.801-.8V6c0-.442.361-.8.801-.8.441 0 .801.357.801.8v7.195z' },
-  { name: 'Hotjar', color: '#FF3C00', top: 396, left: 85, anim: 'float-6', delay: '-3.2s', path: 'M10.119 9.814C12.899 8.27 16.704 6.155 16.704 0h-4.609c0 3.444-1.676 4.375-4.214 5.786C5.1 7.33 1.295 9.444 1.295 15.6h4.61c0-3.444 1.676-4.376 4.214-5.786zM18.096 8.4c0 3.444-1.677 4.376-4.215 5.785-2.778 1.544-6.585 3.66-6.585 9.815h4.609c0-3.444 1.676-4.376 4.214-5.786 2.78-1.544 6.586-3.658 6.586-9.814h-4.609z' },
-  { name: 'Mailchimp', color: '#FFE01B', top: 396, left: 17, anim: 'float-7', delay: '-5.2s', path: 'M11.267 0C6.791-.015-1.82 10.246 1.397 12.964l.79.669a3.88 3.88 0 0 0-.22 1.792c.084.84.518 1.644 1.22 2.266.666.59 1.542.964 2.392.964 1.406 3.24 4.62 5.228 8.386 5.34 4.04.12 7.433-1.776 8.854-5.182.093-.24.488-1.316.488-2.267 0-.956-.54-1.352-.885-1.352-.01-.037-.078-.286-.172-.586-.093-.3-.19-.51-.19-.51.375-.563.382-1.065.332-1.35-.053-.353-.2-.653-.496-.964-.296-.311-.902-.63-1.753-.868l-.446-.124c-.002-.019-.024-1.053-.043-1.497-.014-.32-.042-.822-.197-1.315-.186-.668-.508-1.253-.911-1.627 1.112-1.152 1.806-2.422 1.804-3.511-.003-2.095-2.576-2.729-5.746-1.416l-.672.285A678.22 678.22 0 0 0 12.7.504C12.304.159 11.817.002 11.267 0z' },
-  { name: 'Google Drive', color: '#4285F4', top: 396, left: 51, anim: 'float-8', delay: '-0.3s', path: 'M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z' },
-  { name: 'Dropbox', color: '#0061FF', top: 0, left: 51, anim: 'float-9', delay: '-2.3s', path: 'M6 1.807L0 5.629l6 3.822 6.001-3.822L6 1.807zM18 1.807l-6 3.822 6 3.822 6-3.822-6-3.822zM0 13.274l6 3.822 6.001-3.822L6 9.452l-6 3.822zM18 9.452l-6 3.822 6 3.822 6-3.822-6-3.822zM6 18.371l6.001 3.822 6-3.822-6-3.822L6 18.371z' },
+  { name: '1С:Предприятие', color: '#E11A2B', top: 0, left: 68, anim: 'float-0', delay: '0s', path: 'M3.6 12.1c-.2 4.3-1.1 7.5-2.6 9.2h22c-.9-1.2-1.6-2.9-2-5.1-.2-1.3-.3-2.7-.3-4.1 0-2.3.3-4.3.9-5.9H6.2c-.8 1.8-1.6 3.8-2.1 5.9h14.3v2H3.6zm14.3-3.8v3.8H5.1c.5-1.4 1.1-2.7 1.8-3.8h11z' },
+  { name: 'SAP', color: '#0FAAFF', top: 0, left: 17, anim: 'float-1', delay: '-2s', path: 'M0 6.064v11.872h12.13L24 6.064zm3.264 2.208h.005c.863.001 1.915.245 2.676.633l-.82 1.43c-.835-.404-1.255-.442-1.73-.467-.708-.038-1.064.215-1.069.488-.007.332.669.633 1.305.838.964.306 2.19.715 2.377 1.9L7.77 8.437h2.046l2.064 5.576-.007-5.575h2.37c2.257 0 3.318.764 3.318 2.519 0 1.575-1.09 2.514-2.936 2.514h-.763l-.01 2.094-3.588-.003-.25-.908c-.37.122-.787.189-1.23.189-.456 0-.885-.071-1.263-.2l-.358.919-2 .006.09-.462c-.029.025-.057.05-.087.074-.535.43-1.208.629-2.037.644l-.213.002a5.075 5.075 0 0 1-2.581-.675l.73-1.448c.79.467 1.286.572 1.956.558.347-.007.598-.07.761-.239a.557.557 0 0 0 .156-.369c.007-.376-.53-.553-1.185-.756-.531-.164-1.135-.389-1.606-.735-.559-.41-.825-.924-.812-1.65a1.99 1.99 0 0 1 .566-1.377c.519-.537 1.357-.863 2.363-.863zm10.597 1.67v1.904h.521c.694 0 1.247-.23 1.248-.964 0-.709-.554-.94-1.248-.94zm-5.087.767l-.748 2.362c.223.085.481.133.757.133.268 0 .52-.047.742-.126l-.736-2.37z' },
+  { name: 'Oracle', color: '#C74634', top: 66, left: 34, anim: 'float-2', delay: '-4s', path: 'M16.412 4.412h-8.82a7.588 7.588 0 0 0-.008 15.176h8.828a7.588 7.588 0 0 0 0-15.176zm-.193 12.502H7.786a4.915 4.915 0 0 1 0-9.828h8.433a4.914 4.914 0 1 1 0 9.828z' },
+  { name: 'Microsoft Dynamics', color: '#0B53CE', top: 66, left: 85, anim: 'float-3', delay: '-1s', path: 'M15.805 11.322v4.889a2.536 2.536 0 0 1-1.643 2.374l-1.732.652a.507.507 0 0 1-.686-.475v-5.956l-3.392 1.239a1.015 1.015 0 0 0-.664.953v7.986c0 .705.7 1.195 1.363.953l10.161-3.713a2.535 2.535 0 0 0 1.666-2.382V7.696a2.537 2.537 0 0 1-1.666 2.381l-3.407 1.245Zm0-.532V9.323a2.537 2.537 0 0 0-1.645-2.375l-1.728-.65a.508.508 0 0 0-.686.475v4.59c0 .701-.695 1.191-1.355.956L3.795 9.963a1.015 1.015 0 0 1-.674-.956V1.015c0-.701.695-1.191 1.356-.955l14.718 5.256A2.538 2.538 0 0 1 20.83 7.21c-.136.861-1.05 2.128-1.79 2.398l-3.235 1.182Z' },
+  { name: 'Галактика', color: '#1A3A5C', top: 66, left: 0, anim: 'float-4', delay: '-3s', path: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm3.6-5c0 1.99-1.61 3.6-3.6 3.6S7.4 12.99 7.4 11s1.61-3.6 3.6-3.6 3.6 1.61 3.6 3.6zm-3.6-1.4c-.77 0-1.4.63-1.4 1.4s.63 1.4 1.4 1.4 1.4-.63 1.4-1.4-.63-1.4-1.4-1.4z' },
+  { name: 'Kaspi.kz', color: '#F7941E', top: 132, left: 51, anim: 'float-5', delay: '-5s', path: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5 13l-5-5 5-5-3-3-5 5-5-5-3 3 5 5-5 5 3 3 5-5 5 5 3-3z' },
+  { name: 'Axapta', color: '#0078D4', top: 132, left: 17, anim: 'float-6', delay: '-0.5s', path: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1.5 15h-3V7h3v10zm4.5-6h2v2h-2v-2zm-12 2h-2v-2h2v2z' },
+  { name: '1С:Бухгалтерия', color: '#C62828', top: 198, left: 68, anim: 'float-7', delay: '-2.5s', path: 'M3.6 12.1c-.2 4.3-1.1 7.5-2.6 9.2h22c-.9-1.2-1.6-2.9-2-5.1-.2-1.3-.3-2.7-.3-4.1 0-2.3.3-4.3.9-5.9H6.2c-.8 1.8-1.6 3.8-2.1 5.9h14.3v2H3.6zm14.3-3.8v3.8H5.1c.5-1.4 1.1-2.7 1.8-3.8h11z' },
+  { name: 'Teradata', color: '#F37421', top: 198, left: 0, anim: 'float-8', delay: '-4.5s', path: 'M12 0C5 0 0 5.65 0 12.08C0 18.83 5 24 12 24S24 18.83 24 12.08C24 5.65 19 0 12 0M8.47 3.44H11.97V6.7H15.55V9.56H11.97V14.78C11.97 16.36 12.74 17.05 13.9 17.05C14.32 17.05 14.88 16.93 15.41 16.73C15.79 17.73 16.46 18.63 17.18 19.35A7 7 0 0 1 13.66 20.32C10.54 20.32 8.47 18.67 8.47 15.04V3.45Z' },
+  { name: 'IS-CRM', color: '#2E7D32', top: 198, left: 34, anim: 'float-9', delay: '-1.5s', path: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-4 5h2v10H8V7zm8 10h-2v-4h2v4zm0-6h-2V7h2v4z' },
+  { name: '1С:Документооборот', color: '#D32F2F', top: 264, left: 85, anim: 'float-0', delay: '-3.5s', path: 'M3.6 12.1c-.2 4.3-1.1 7.5-2.6 9.2h22c-.9-1.2-1.6-2.9-2-5.1-.2-1.3-.3-2.7-.3-4.1 0-2.3.3-4.3.9-5.9H6.2c-.8 1.8-1.6 3.8-2.1 5.9h14.3v2H3.6zm14.3-3.8v3.8H5.1c.5-1.4 1.1-2.7 1.8-3.8h11z' },
+  { name: 'Navision', color: '#0067B8', top: 264, left: 17, anim: 'float-1', delay: '-5.5s', path: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15H8V7h2v10zm3-8c2.21 0 4 1.79 4 4s-1.79 4-4 4-4-1.79-4-4 1.79-4 4-4z' },
+  { name: 'SAP Business One', color: '#0FAAFF', top: 264, left: 51, anim: 'float-2', delay: '-0.8s', path: 'M0 6.064v11.872h12.13L24 6.064zM12 8.272h5.297l1.35 3.8-1.35 3.8H12V8.272z' },
+  { name: 'Epicor', color: '#003163', top: 330, left: 0, anim: 'float-3', delay: '-2.8s', path: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 5h5v2h-5V7zm0 10V7h-2v12h7v-2h-5z' },
+  { name: 'Infor', color: '#0096D6', top: 330, left: 68, anim: 'float-4', delay: '-4.2s', path: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15H8V7h2v10zm6 0h-2V7h2v10z' },
+  { name: 'Odoo', color: '#7C3AED', top: 330, left: 34, anim: 'float-5', delay: '-1.2s', path: 'M21.1002 15.7957c-1.6015 0-2.8997-1.2983-2.8997-2.8998s1.2983-2.8997 2.8997-2.8997c1.6015 0 2.8998 1.2982 2.8998 2.8997 0 1.5999-1.2979 2.8998-2.8998 2.8998zm0-1.2c.9388.0006 1.7003-.7601 1.7008-1.6989.0004-.9388-.7602-1.7003-1.699-1.7007h-.0018c-.9388.0004-1.6994.7619-1.699 1.7007.0005.9381.761 1.6985 1.699 1.699zm-6.0655 1.2c-1.6014 0-2.8997-1.2983-2.8997-2.8998s1.2983-2.8997 2.8997-2.8997c1.6015 0 2.8998 1.2982 2.8998 2.8997 0 1.5999-1.2999 2.8998-2.8998 2.8998zm0-1.2c.9389.0006 1.7003-.7601 1.7008-1.6989.0005-.9388-.7602-1.7003-1.699-1.7007h-.0018c-.9388.0004-1.6994.7619-1.699 1.7007.0005.9381.761 1.6985 1.699 1.699zM11.865 12.858c0 1.6199-1.2979 2.9378-2.8977 2.9378s-2.8998-1.314-2.8998-2.9358 1.1799-2.8597 2.8998-2.8597c.6359 0 1.2239.134 1.6998.484v-1.68a.6.6 0 0 1 1.2 0v4.0537h-.002zm-2.8977 1.7399c.9388.0005 1.7002-.7602 1.7007-1.699.0005-.9388-.7602-1.7003-1.699-1.7007h-.0017c-.9389.0004-1.6995.7619-1.699 1.7007.0004.9381.7608 1.6985 1.699 1.699zm-6.0675 1.1979C1.2983 15.7957 0 14.4974 0 12.8959s1.2983-2.8997 2.8998-2.8997 2.8997 1.2982 2.8997 2.8997c0 1.5999-1.2999 2.8998-2.8997 2.8998zm0-1.2c.9388.0006 1.7002-.7601 1.7007-1.699.0005-.9387-.7602-1.7002-1.699-1.7006h-.0017c-.9388.0004-1.6995.7619-1.699 1.7007.0004.9381.7608 1.6985 1.699 1.699z' },
+  { name: 'SAP S/4HANA', color: '#1B8BFF', top: 396, left: 85, anim: 'float-6', delay: '-3.2s', path: 'M0 6.064v11.872h12.13L24 6.064zM16 8.272v7.456H12V8.272h4z' },
+  { name: 'Microsoft Dynamics GP', color: '#00A4EF', top: 396, left: 17, anim: 'float-7', delay: '-5.2s', path: 'M15.805 11.322v4.889a2.536 2.536 0 0 1-1.643 2.374l-1.732.652a.507.507 0 0 1-.686-.475v-5.956l-3.392 1.239a1.015 1.015 0 0 0-.664.953v7.986c0 .705.7 1.195 1.363.953l10.161-3.713a2.535 2.535 0 0 0 1.666-2.382V7.696a2.537 2.537 0 0 1-1.666 2.381l-3.407 1.245Zm0-.532V9.323a2.537 2.537 0 0 0-1.645-2.375l-1.728-.65a.508.508 0 0 0-.686.475v4.59c0 .701-.695 1.191-1.355.956L3.795 9.963a1.015 1.015 0 0 1-.674-.956V1.015c0-.701.695-1.191 1.356-.955l14.718 5.256A2.538 2.538 0 0 1 20.83 7.21c-.136.861-1.05 2.128-1.79 2.398l-3.235 1.182Z' },
+  { name: 'КиберПлатеж (CyberPlat)', color: '#1565C0', top: 396, left: 51, anim: 'float-8', delay: '-0.3s', path: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15H8V7h2v10zm5-6h-3V7h-2v6h3v4h2v-4h3V7h-2v6h-1z' },
+  { name: 'Parus (Парус)', color: '#00897B', top: 0, left: 51, anim: 'float-9', delay: '-2.3s', path: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15H8V7h2v10zm2-8c1.66 0 3 1.34 3 3s-1.34 3-3 3h-1V9h1z' },
 ]
 
 // ─── Explore More Cards ───────────────────────────────────────────────────────
@@ -379,46 +379,17 @@ export default function HomePage() {
       <section className="relative -mt-[52px]">
         {/* Background */}
         <div className="absolute inset-0 z-0 overflow-hidden">
-          <div className="absolute inset-0" style={{ background: 'linear-gradient(160deg, #002147 0%, #003066 40%, #001a3d 100%)' }} />
-          <div
-            className="absolute inset-0 opacity-[0.14]"
-            style={{
-              backgroundImage:
-                'linear-gradient(rgba(120,165,255,0.6) 1px, transparent 1px), linear-gradient(90deg, rgba(120,165,255,0.6) 1px, transparent 1px), linear-gradient(rgba(120,165,255,0.3) 0.5px, transparent 0.5px), linear-gradient(90deg, rgba(120,165,255,0.3) 0.5px, transparent 0.5px)',
-              backgroundSize: '120px 120px, 120px 120px, 24px 24px, 24px 24px',
-            }}
-          />
-          <div
-            className="absolute inset-0 opacity-[0.18]"
-            style={{
-              backgroundImage: 'radial-gradient(circle, rgba(120,165,255,0.9) 1.5px, transparent 1.5px)',
-              backgroundSize: '120px 120px',
-            }}
-          />
-          <div className="absolute inset-0" style={{ opacity: 1 }}>
+          <div className="absolute inset-0">
             <Image
-              alt="StudyVerse platform interface preview"
+              alt="EpiQ AI platform interface"
               fill
               className="object-cover object-center"
               sizes="100vw"
               src={nextImg('/_next/static/media/learnhouse-background-hero.20s1qnl4h3-ap.png')}
             />
           </div>
-          <div
-            className="absolute inset-0 opacity-[0.15] pointer-events-none"
-            style={{
-              backgroundImage:
-                'linear-gradient(rgba(255,255,255,0.4) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.4) 1px, transparent 1px), linear-gradient(rgba(255,255,255,0.2) 0.5px, transparent 0.5px), linear-gradient(90deg, rgba(255,255,255,0.2) 0.5px, transparent 0.5px)',
-              backgroundSize: '120px 120px, 120px 120px, 24px 24px, 24px 24px',
-            }}
-          />
-          <div
-            className="absolute inset-0 opacity-[0.25] pointer-events-none"
-            style={{
-              backgroundImage: 'radial-gradient(circle, rgba(255,255,255,0.8) 1.5px, transparent 1.5px)',
-              backgroundSize: '120px 120px',
-            }}
-          />
+          <div className="absolute inset-0" style={{ background: 'linear-gradient(160deg, #1248A6 0%, #3E88FF 50%, #8AAAD9 100%)', mixBlendMode: 'overlay', opacity: 0.85 }} />
+          <div className="absolute inset-0" style={{ background: 'linear-gradient(160deg, #1248A6 0%, transparent 40%, #0d3575 100%)', opacity: 0.7 }} />
           <div className="absolute bottom-0 left-0 right-0 h-[500px] bg-gradient-to-t from-white via-white/70 to-transparent" />
         </div>
 
@@ -503,13 +474,13 @@ export default function HomePage() {
             <p className="text-black/30 text-2xl md:text-[32px] leading-[1.4] font-semibold">A new era for enterprise intelligence.</p>
             <p className="mt-6 text-black text-2xl md:text-[32px] leading-[1.4] font-semibold">
               EpiQ AI is the AI-native ERP platform that brings together{' '}
-              <FeatureBadge href="#features" color="#3b82f6" icon={<Icon.Chart size={20} />}>Financial Analytics</FeatureBadge>{' '}
+              <FeatureBadge href="#features" color="#3E88FF" icon={<Icon.Chart size={20} />}>Financial Analytics</FeatureBadge>{' '}
               predictive{' '}
-              <FeatureBadge href="#features" color="#f97316" icon={<Icon.Sparkle size={20} />}>Spoilage Detection</FeatureBadge>{' '}
+              <FeatureBadge href="#features" color="#1248A6" icon={<Icon.Sparkle size={20} />}>Spoilage Detection</FeatureBadge>{' '}
               and intelligent{' '}
-              <FeatureBadge href="#features" color="#06b6d4" icon={<Icon.Cube size={20} />}>Inventory Management</FeatureBadge>{' '}
+              <FeatureBadge href="#features" color="#8AAAD9" icon={<Icon.Cube size={20} />}>Inventory Management</FeatureBadge>{' '}
               with{' '}
-              <FeatureBadge href="#features" color="#a855f7" icon={<Icon.AI size={20} />}>AI Automation</FeatureBadge>{' '}
+              <FeatureBadge href="#features" color="#313847" icon={<Icon.AI size={20} />}>AI Automation</FeatureBadge>{' '}
               to transform how businesses operate.
             </p>
             <p className="mt-8 text-black text-2xl md:text-[32px] leading-[1.4] font-semibold whitespace-pre-line">
@@ -593,7 +564,7 @@ export default function HomePage() {
             <div className="rounded-2xl nice-shadow overflow-hidden bg-white relative z-10">
               <div className="grid grid-cols-1 lg:grid-cols-2 min-h-[420px]">
                 {/* Left: Visual */}
-                <div className="relative overflow-hidden bg-gradient-to-br from-blue-50 to-blue-100/50 p-6 md:p-10">
+                <div className="relative overflow-hidden bg-gradient-to-br from-light-grey/30 to-tailwind/10 p-6 md:p-10">
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full blur-3xl opacity-20 pointer-events-none transition-colors duration-500" style={{ backgroundColor: showcaseTabs[activeShowcase].color }} />
                   <div className="w-full h-full min-h-[280px] md:min-h-[340px]">
                     <div className="relative w-full h-full flex items-center justify-center">
@@ -683,7 +654,7 @@ export default function HomePage() {
       <section className="px-6 md:px-12 lg:px-20">
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-2xl mx-auto">
-            <span className="inline-flex items-center gap-1.5 bg-indigo-500/10 text-indigo-600 rounded-lg px-2.5 py-1 text-sm font-bold mb-4">
+            <span className="inline-flex items-center gap-1.5 bg-horizon/10 text-horizon rounded-lg px-2.5 py-1 text-sm font-bold mb-4">
               <Icon.Book size={16} />
               Case Studies
             </span>
@@ -695,7 +666,7 @@ export default function HomePage() {
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
               {
-                icon: <Icon.Cube size={22} className="text-emerald-600" />,
+                icon: <Icon.Cube size={22} className="text-horizon" />,
                 industry: 'Chemical Manufacturing',
                 title: '95% spoilage prediction accuracy cuts waste by $2.4M',
                 result: '42% reduction in material waste',
@@ -703,10 +674,10 @@ export default function HomePage() {
                 quote: 'EpiQ AI predicted chemical degradation patterns we didn\'t even know existed. We went from reactive disposal to proactive lifecycle management.',
                 author: 'CTO',
                 company: 'Premium Chemical Solutions',
-                gradient: 'from-emerald-50 to-emerald-100/50',
+                gradient: 'from-horizon/5 to-oceanic/5',
               },
               {
-                icon: <Icon.Card size={22} className="text-blue-600" />,
+                icon: <Icon.Card size={22} className="text-oceanic" />,
                 industry: 'Financial Services',
                 title: 'AI-driven forecasting improves cash flow accuracy by 87%',
                 result: '$1.8M in optimized working capital',
@@ -714,10 +685,10 @@ export default function HomePage() {
                 quote: 'Our finance team used to spend weeks on quarterly forecasts. Now EpiQ AI generates accurate projections in real-time, flagging risks before they materialize.',
                 author: 'CFO',
                 company: 'Atlas Financial Group',
-                gradient: 'from-blue-50 to-blue-100/50',
+                gradient: 'from-oceanic/5 to-tailwind/5',
               },
               {
-                icon: <Icon.Briefcase size={22} className="text-amber-600" />,
+                icon: <Icon.Briefcase size={22} className="text-stone" />,
                 industry: 'Food & Beverage',
                 title: 'Shelf-life prediction saves $1.2M in spoiled inventory',
                 result: '68% fewer expired product write-offs',
@@ -725,10 +696,10 @@ export default function HomePage() {
                 quote: 'We were writing off millions in expired goods every year. EpiQ AI\'s spoilage models now tell us exactly when to discount, donate, or redistribute stock.',
                 author: 'VP Operations',
                 company: 'Harvest Fresh Foods',
-                gradient: 'from-amber-50 to-amber-100/50',
+                gradient: 'from-stone/5 to-blackout/5',
               },
               {
-                icon: <Icon.Building size={22} className="text-purple-600" />,
+                icon: <Icon.Building size={22} className="text-tailwind" />,
                 industry: 'Pharmaceutical Logistics',
                 title: 'Real-time cold chain monitoring cuts compliance incidents by 91%',
                 result: 'Zero regulatory fines in 12 months',
@@ -736,7 +707,7 @@ export default function HomePage() {
                 quote: 'Temperature deviations in our cold chain used to mean lost shipments and compliance headaches. EpiQ AI\'s predictive alerts give us hours of warning, not minutes.',
                 author: 'Quality Director',
                 company: 'MediChain Logistics',
-                gradient: 'from-purple-50 to-purple-100/50',
+                gradient: 'from-tailwind/5 to-horizon/5',
               },
             ].map((cs, i) => (
               <div key={i} className={`rounded-2xl bg-gradient-to-br ${cs.gradient} p-8 relative overflow-hidden group nice-shadow`}>
@@ -781,34 +752,89 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══ Enterprise Ready Section ═══ */}
+      {/* ═══ Pricing Section ═══ */}
       <div className="h-16 md:h-24" />
       <section id="pricing" className="px-6 md:px-12 lg:px-20">
-        <div className="max-w-7xl mx-auto rounded-2xl nice-shadow overflow-hidden bg-white relative z-10">
-          <div className="pt-10 md:pt-14 px-8 md:px-12 text-center relative z-20">
-            <div className="inline-flex items-center gap-1.5 bg-emerald-500/10 text-emerald-600 rounded-lg px-2.5 py-1 text-sm font-bold mb-4">
-              <Icon.Shield size={16} />
-              Enterprise Ready
-            </div>
-            <div className="relative h-[44px] md:h-[52px] overflow-hidden">
-              <h3 className="text-black font-black text-[28px] md:text-[36px] leading-[1.1] tracking-tight">Secure. Compliant. Reliable.</h3>
-            </div>
-            <div className="mt-3 inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-sm font-semibold" style={{ backgroundColor: 'rgba(59,130,245, 0.15)', color: 'rgb(59,130,245)' }}>
-              <Icon.Users size={14} />
-              Multi-tenant Architecture
-            </div>
-            <p className="mt-4 text-black/50 text-base md:text-lg leading-relaxed font-medium max-w-2xl mx-auto">
-              SOC 2 compliant, GDPR ready, with role-based access control, audit trails, and SSO integration. Enterprise-grade security out of the box.
-            </p>
+        <div className="max-w-7xl mx-auto text-center">
+          <div className="inline-flex items-center gap-1.5 bg-horizon/10 text-horizon rounded-lg px-2.5 py-1 text-sm font-bold mb-4">
+            <Icon.Money size={16} />
+            Pricing
           </div>
-          <div className="relative h-[260px] md:h-[320px] overflow-hidden -mt-4">
-            <div className="absolute left-1/2 -translate-x-1/2 top-0">
-              <div className="block" style={{ width: 600, height: 600 }} />
+          <h2 className="text-black font-black text-[32px] md:text-[44px] leading-[1.08] tracking-tight">Flexible plans for every scale.</h2>
+          <p className="mt-4 text-black/50 text-base md:text-lg leading-relaxed font-medium max-w-2xl mx-auto">
+            Start with a pilot. Scale as you grow. No hidden fees.
+          </p>
+        </div>
+        <div className="mt-10 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+          {[
+            {
+              name: 'Starter',
+              price: '$0',
+              period: 'forever',
+              desc: 'Get started with essential AI tools. Perfect for small teams exploring AI-native ERP.',
+              features: ['Up to 10 users', 'Basic financial analytics', 'Inventory tracking', 'Standard reports', 'Community support'],
+              cta: 'Start Free',
+              ctaStyle: 'bg-white text-black border border-neutral-200 hover:bg-neutral-50',
+              featured: false,
+            },
+            {
+              name: 'Professional',
+              price: '$499',
+              period: '/month',
+              desc: 'AI-powered insights for growing businesses. Unlock predictive analytics and automation.',
+              features: ['Up to 50 users', 'Advanced AI predictions', 'Spoilage detection', 'Custom dashboards', 'Email & chat support', 'API access'],
+              cta: 'Start Pilot',
+              ctaStyle: 'bg-horizon text-white hover:bg-horizon/90',
+              featured: true,
+            },
+            {
+              name: 'Enterprise',
+              price: 'Custom',
+              period: '',
+              desc: 'Dedicated infrastructure, custom AI models, and enterprise-grade compliance.',
+              features: ['Unlimited users', 'Custom ML models', 'Multi-tenant architecture', 'SSO / OIDC / RBAC', 'Audit trails & SOC 2', 'Dedicated support & SLA', 'On-premise option'],
+              cta: 'Contact Us',
+              ctaStyle: 'bg-white text-black border border-neutral-200 hover:bg-neutral-50',
+              featured: false,
+            },
+          ].map((plan) => (
+            <div
+              key={plan.name}
+              className={`relative flex flex-col rounded-2xl nice-shadow bg-white overflow-hidden ${plan.featured ? 'ring-2 ring-horizon scale-[1.02] md:scale-105' : ''}`}
+            >
+              {plan.featured && (
+                <div className="absolute top-0 left-0 right-0 bg-horizon text-white text-xs font-bold text-center py-1.5 tracking-wider uppercase">
+                  Most Popular
+                </div>
+              )}
+              <div className={`p-6 md:p-8 ${plan.featured ? 'pt-10' : ''}`}>
+                <h3 className="text-black font-black text-xl">{plan.name}</h3>
+                <div className="mt-3 flex items-baseline gap-1">
+                  <span className="text-black font-black text-[40px] leading-none tracking-tight">{plan.price}</span>
+                  {plan.period && <span className="text-black/40 text-sm font-medium">{plan.period}</span>}
+                </div>
+                <p className="mt-3 text-black/50 text-sm leading-relaxed">{plan.desc}</p>
+                <ul className="mt-6 space-y-3">
+                  {plan.features.map((feat) => (
+                    <li key={feat} className="flex items-center gap-2.5 text-sm text-black/60">
+                      <svg className="flex-shrink-0 text-emerald-500" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M13.3 4.3L6 11.6l-3.3-3.3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                      {feat}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="mt-auto p-6 md:p-8 pt-0">
+                <a
+                  href="#contact"
+                  className={`block text-center w-full px-5 py-2.5 text-[15px] font-bold rounded-lg transition-colors ${plan.ctaStyle}`}
+                >
+                  {plan.cta}
+                </a>
+              </div>
             </div>
-            <div className="absolute bottom-0 left-0 right-0 h-[30%] z-10" style={{ background: 'linear-gradient(to top, white, transparent)' }} />
-            <div className="absolute top-0 bottom-0 left-0 w-[10%] z-10" style={{ background: 'linear-gradient(to right, white, transparent)' }} />
-            <div className="absolute top-0 bottom-0 right-0 w-[10%] z-10" style={{ background: 'linear-gradient(to left, white, transparent)' }} />
-          </div>
+          ))}
         </div>
       </section>
 
@@ -865,12 +891,12 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto rounded-2xl overflow-hidden bg-neutral-950 relative crt-box">
           <div className="crt-box-scanlines" />
           <div className="crt-box-beam" />
-          <div className="absolute top-0 left-0 w-[400px] h-[400px] pointer-events-none z-[1]" style={{ background: 'radial-gradient(ellipse at top left, rgba(34,197,94,0.12) 0%, transparent 70%)' }} />
+          <div className="absolute top-0 left-0 w-[400px] h-[400px] pointer-events-none z-[1]" style={{ background: 'radial-gradient(ellipse at top left, rgba(62,136,255,0.12) 0%, transparent 70%)' }} />
           <div className="relative z-10 p-10 md:p-16">
             <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-12 lg:gap-20">
               <div className="lg:max-w-lg">
                 <div className="mb-6">
-                  <pre className="crt-logo-glow relative text-green-400 text-[6px] md:text-[8px] leading-[1.15] select-none" style={{ fontFamily: "'Space Mono', monospace" }} aria-hidden="true">
+                  <pre className="crt-logo-glow relative text-horizon text-[6px] md:text-[8px] leading-[1.15] select-none" style={{ fontFamily: "'Space Mono', monospace" }} aria-hidden="true">
 {`          ████████████████████
          ██████████████████████
          ██████████████████████
@@ -884,7 +910,7 @@ export default function HomePage() {
 ████████                        ████████`}
                   </pre>
                 </div>
-                <span className="text-xs font-bold uppercase tracking-widest text-green-400/60">AI-Native Architecture</span>
+                <span className="text-xs font-bold uppercase tracking-widest text-horizon/60">AI-Native Architecture</span>
                 <h2 className="mt-3 text-white font-black text-[32px] md:text-[44px] leading-[1.08] tracking-tight">Built for AI from the ground up.</h2>
                 <p className="mt-4 text-white/45 text-base md:text-lg leading-relaxed font-medium">
                   EpiQ AI is architected natively for artificial intelligence. Every module — finance, inventory, procurement — has ML models embedded from day one, not bolted on later.
@@ -899,12 +925,12 @@ export default function HomePage() {
               </div>
               <div className="grid grid-cols-1 gap-5 lg:pt-2 lg:max-w-sm">
                 {[
-                  { icon: <Icon.Chart size={18} className="text-green-400/70" />, title: 'Financial AI', desc: 'Real-time anomaly detection, cash flow forecasting, and spend optimization models.' },
-                  { icon: <Icon.Sparkle size={18} className="text-green-400/70" />, title: 'Spoilage Prediction', desc: 'ML models trained on chemical degradation patterns to predict shelf-life and waste.' },
-                  { icon: <Icon.Cube size={18} className="text-green-400/70" />, title: 'Self-learning System', desc: 'Models improve over time with your data. The more you use it, the smarter it gets.' },
+                  { icon: <Icon.Chart size={18} className="text-horizon/70" />, title: 'Financial AI', desc: 'Real-time anomaly detection, cash flow forecasting, and spend optimization models.' },
+                  { icon: <Icon.Sparkle size={18} className="text-horizon/70" />, title: 'Spoilage Prediction', desc: 'ML models trained on chemical degradation patterns to predict shelf-life and waste.' },
+                  { icon: <Icon.Cube size={18} className="text-horizon/70" />, title: 'Self-learning System', desc: 'Models improve over time with your data. The more you use it, the smarter it gets.' },
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-3">
-                    <div className="mt-0.5 flex-shrink-0 w-8 h-8 rounded-lg bg-green-400/[0.08] flex items-center justify-center">{item.icon}</div>
+                    <div className="mt-0.5 flex-shrink-0 w-8 h-8 rounded-lg bg-horizon/[0.08] flex items-center justify-center">{item.icon}</div>
                     <div>
                       <p className="text-white font-semibold text-[15px]">{item.title}</p>
                       <p className="text-white/35 text-sm leading-snug">{item.desc}</p>
@@ -993,14 +1019,15 @@ export default function HomePage() {
       {/* ═══ CTA Section ═══ */}
       <div className="h-16 md:h-24" />
       <section id="contact" className="px-6 md:px-12 lg:px-20">
-        <div className="max-w-7xl mx-auto rounded-2xl overflow-hidden relative">
+        <div className="max-w-7xl mx-auto rounded-2xl overflow-hidden relative min-h-[340px] md:min-h-[420px]">
+          <div className="absolute inset-0 z-0" style={{ background: 'linear-gradient(160deg, #1248A6 0%, #3E88FF 50%, #8AAAD9 100%)' }} />
           <img
             alt="Transform your business today"
             loading="lazy"
-            className="w-full h-auto block"
+            className="w-full h-full object-cover block relative z-0 mix-blend-overlay opacity-30"
             src={nextImg('/new/illustrations/cta.png')}
           />
-          <div className="absolute inset-0 z-10 flex flex-col items-center justify-start pt-10 md:pt-16 px-6">
+          <div className="absolute inset-0 z-10 flex flex-col items-center justify-center pt-10 md:pt-16 px-6">
             <h2 className="text-white font-black text-[32px] md:text-[48px] leading-[1.08] tracking-tight text-center">Ready to transform your business?</h2>
             <p className="mt-4 text-white/70 text-base md:text-lg leading-relaxed font-medium max-w-2xl text-center">
               Start with a no-risk pilot and see measurable results within 90 days.
@@ -1066,7 +1093,7 @@ export default function HomePage() {
             </div>
             <div className="flex flex-wrap items-center gap-2">
               <div className="inline-flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white nice-shadow">
-                <Icon.Shield size={20} className="text-[#3DA639]" />
+                <Icon.Shield size={20} className="text-horizon" />
                 <div>
                   <p className="text-[12px] font-bold leading-tight text-neutral-900">SOC 2 Compliant</p>
                   <p className="text-[10px] font-medium leading-snug mt-0.5 text-black/30">Enterprise security standards</p>

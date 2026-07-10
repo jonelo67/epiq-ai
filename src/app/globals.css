@@ -4,12 +4,28 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #0a0a0a;
+  --foreground: #131818;
+  --light-grey: #E2E7EA;
+  --stone: #313847;
+  --blackout: #131818;
+  --tailwind: #8AAAD9;
+  --horizon: #3E88FF;
+  --oceanic: #1248A6;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
+  font-family: 'Inter', sans-serif;
+}
+
+::selection {
+  background: rgba(62, 136, 255, 0.2);
+  color: var(--blackout);
 }
 
 /* Custom shadow used throughout the page */
@@ -51,7 +67,7 @@ body {
   background: linear-gradient(
     to bottom,
     transparent 0%,
-    rgba(34, 197, 94, 0.04) 50%,
+    rgba(62, 136, 255, 0.04) 50%,
     transparent 100%
   );
   z-index: 2;
@@ -59,7 +75,7 @@ body {
 
 /* CRT logo glow */
 .crt-logo-glow {
-  text-shadow: 0 0 8px rgba(74, 222, 128, 0.5), 0 0 16px rgba(74, 222, 128, 0.3);
+  text-shadow: 0 0 8px rgba(62, 136, 255, 0.5), 0 0 16px rgba(62, 136, 255, 0.3);
 }
 
 /* Float animations for integrations section */

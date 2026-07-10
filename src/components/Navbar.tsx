@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
@@ -101,7 +101,7 @@ const resourcesSections: DropdownSection[] = [
 
 // ─── Dropdown Panel ──────────────────────────────────────────────────────────
 
-function DropdownPanel({ sections, dark }: { sections: DropdownSection[]; dark: boolean }) {
+function DropdownPanel({ sections }: { sections: DropdownSection[] }) {
   return (
     <div className="absolute top-full left-0 mt-2 w-[480px] rounded-2xl bg-white shadow-xl border border-black/5 p-4 grid grid-cols-2 gap-x-4 gap-y-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
       {sections.map((section) => (
@@ -152,37 +152,38 @@ function DropdownPanel({ sections, dark }: { sections: DropdownSection[]; dark: 
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
   const pathname = usePathname()
-  const isHome = pathname === '/'
-  const dark = isHome
 
-  const textColor = dark ? 'text-white' : 'text-black'
-  const ctaClass = dark
-    ? 'px-4 py-1.5 text-[15px] rounded-lg transition-colors font-semibold text-black bg-white hover:bg-white/90'
-    : 'px-4 py-1.5 text-[15px] rounded-lg transition-colors font-semibold text-white bg-black hover:bg-black/90'
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 600)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
+  const textColor = scrolled ? 'text-black' : 'text-white'
+  const ctaClass = scrolled
+    ? 'px-4 py-1.5 text-[15px] rounded-lg transition-colors font-semibold text-white bg-blackout hover:bg-blackout/90'
+    : 'px-4 py-1.5 text-[15px] rounded-lg transition-colors font-semibold text-blackout bg-white hover:bg-white/90'
 
   return (
     <>
       {/* Navbar */}
       <div
-        className={`w-full fixed inset-x-0 z-[200] transition-[background-color,backdrop-filter,top] duration-500 ${
-          dark ? 'bg-transparent' : 'bg-transparent'
+        className={`w-full fixed inset-x-0 z-[200] transition-all duration-500 ${
+          scrolled
+            ? 'bg-white/70 backdrop-blur-xl'
+            : 'bg-transparent'
         }`}
         style={{
           top: 0,
-          boxShadow: 'none',
+          boxShadow: scrolled ? '0 1px 3px rgba(0,0,0,0.04), 0 4px 12px rgba(0,0,0,0.06)' : 'none',
           transition: 'top 0.3s, background-color 0.3s, backdrop-filter 0.5s, box-shadow 0.5s',
+          maskImage: scrolled ? 'linear-gradient(to bottom, black 60%, transparent 100%)' : 'none',
+          WebkitMaskImage: scrolled ? 'linear-gradient(to bottom, black 60%, transparent 100%)' : 'none',
         }}
       >
-        {/* Blur gradient backdrop */}
-        <div
-          className="absolute inset-x-0 top-0 h-[120px] pointer-events-none z-[-1]"
-          style={{
-            maskImage: 'linear-gradient(black, transparent)',
-            WebkitMaskImage: 'linear-gradient(black, transparent)',
-            backdropFilter: 'blur(12px)',
-          }}
-        />
 
         {/* Mobile Navbar */}
         <div className="md:hidden">
@@ -193,7 +194,7 @@ export default function Navbar() {
                 src="/epiq_logo.svg"
                 width={110}
                 height={38}
-                className="h-8 w-auto"
+                className={`h-8 w-auto transition-all duration-500 ${scrolled ? '' : 'brightness-0 invert'}`}
                 unoptimized
               />
             </Link>
@@ -204,7 +205,7 @@ export default function Navbar() {
 
           {/* Mobile Menu */}
           {mobileMenuOpen && (
-            <div className={`${dark ? 'bg-[#001a3d]/95 border-white/10' : 'bg-white border-black/5'} border-t px-5 py-4 space-y-3`}>
+            <div className="bg-white/95 backdrop-blur-xl border-black/5 border-t px-5 py-4 space-y-3">
               <a href="#features" className={`block text-[15px] font-semibold ${textColor}`} onClick={() => setMobileMenuOpen(false)}>
                 Features
               </a>
@@ -217,7 +218,7 @@ export default function Navbar() {
               <a href="#about" className={`block text-[15px] font-semibold ${textColor}`} onClick={() => setMobileMenuOpen(false)}>
                 About
               </a>
-              <div className={`pt-2 border-t ${dark ? 'border-white/10' : 'border-black/5'} space-y-2`}>
+              <div className="pt-2 border-t border-black/5 space-y-2">
                 <a href="#contact" className={`block text-[15px] font-semibold ${textColor}`} onClick={() => setMobileMenuOpen(false)}>
                   Contact
                 </a>
@@ -243,7 +244,7 @@ export default function Navbar() {
                 src="/epiq_logo.svg"
                 width={110}
                 height={38}
-                className="h-8 w-auto"
+                className={`h-8 w-auto transition-all duration-500 ${scrolled ? '' : 'brightness-0 invert'}`}
                 unoptimized
               />
             </Link>
@@ -254,7 +255,7 @@ export default function Navbar() {
                   Platform
                   <ChevronDownIcon className="h-4 w-4 transition-transform duration-200 group-hover:rotate-180" />
                 </button>
-                <DropdownPanel sections={productSections} dark={dark} />
+                <DropdownPanel sections={productSections} />
               </div>
 
               {/* Resources Dropdown (CSS group-hover) */}
@@ -263,7 +264,7 @@ export default function Navbar() {
                   Resources
                   <ChevronDownIcon className="h-4 w-4 transition-transform duration-200 group-hover:rotate-180" />
                 </button>
-                <DropdownPanel sections={resourcesSections} dark={dark} />
+                <DropdownPanel sections={resourcesSections} />
               </div>
 
               {/* Direct Links */}
